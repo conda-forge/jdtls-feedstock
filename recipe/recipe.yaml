@@ -1,5 +1,5 @@
 context:
-  version: "1.63.0"
+  version: "1.64.0"
 
 package:
   name: jdtls
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/eclipse/eclipse.jdt.ls/archive/v${{ version }}.tar.gz
-  sha256: 784c16f553eb58d086aff001661e9aad67f17a5d38e567af4fc51dcf0ae283bf
+  sha256: 09b20b326d87b736b6b9fc1b77457864b752e37ce8dcafa54c04b1e7379960a2
 
 build:
   number: 0
